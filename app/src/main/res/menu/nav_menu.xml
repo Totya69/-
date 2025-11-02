@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+    <item
+        android:id="@+id/nav_profile"
+        android:title="Профиль"
+        android:icon="@drawable/joku" />
+
+    <item
+        android:id="@+id/nav_watch_history"
+        android:title="История просмотров"
+        android:icon="@drawable/ic_movie_history" />
+
+    <item
+        android:id="@+id/nav_favorites"
+        android:title="Избранное"
+        android:icon="@drawable/ic_favorite" />
+
+    <item
+        android:id="@+id/nav_comments"
+        android:title="Мои комментарии"
+        android:icon="@drawable/ic_comment" />
+
+    <item
+        android:id="@+id/nav_statistics"
+        android:title="Статистика"
+        android:icon="@drawable/ic_statistics" />
+</menu>

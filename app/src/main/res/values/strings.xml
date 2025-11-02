@@ -1,0 +1,5 @@
+<resources>
+    <string name="app_name">project_chikatilo</string>
+    <string name="nav_open">Открыть меню</string>
+    <string name="nav_close">Закрыть меню</string>
+</resources>
